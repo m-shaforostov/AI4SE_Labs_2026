@@ -1,0 +1,128 @@
+{
+  "questions": [
+    {
+      "question": 1,
+      "heading": "Comparison to the four answers to the first question.",
+      "answers": [
+        {
+          "answer": 1,
+          "approach": "Basic approach",
+          "reasoning": "Compared with the others the model provided two possible fixes, plus the only explanation of why `getInstance()` won’t help. Two ideas for fixing it, but no example code. It explained the cause better than the original, but left me guessing how to get the bean (−2) and share it with the pages (−1).",
+          "rating": "7/10"
+        },
+        {
+          "answer": 2,
+          "approach": "Rude",
+          "reasoning": "The only one with full examples for both Java and XML. I could follow the whole fix, from starting Spring to making sure the web pages could still use the same bean. This was the easiest to follow because it showed exactly what to replace in the XML and how to keep JSP tags working.",
+          "rating": "10/10"
+        },
+        {
+          "answer": 3,
+          "approach": "Basic + agents.md",
+          "reasoning": "A shorter version of Answer 2 with clear advice on where to put the bean. It was quicker to read than Answer 2, but it skipped the XML example for starting Spring (−1).",
+          "rating": "9/10"
+        },
+        {
+          "answer": 4,
+          "approach": "Basic + agents.md + rg",
+          "reasoning": "The shortest code example of the four, plus a reminder to check the version. It gave me more to try than Answer 1, but skipped how to start Spring (−1) and share the bean with the pages (−1), too.",
+          "rating": "8/10"
+        }
+      ],
+      "conclusion": "The basic answer explained why the field was null, but I still wasn’t sure how to fix it. The retry worked best for me because it showed exactly what to change in both Java and XML. The agents.md answer gave a shorter fix and explained where the bean belongs, but forgot spring listener registration. The grep/rg answer had the shortest example, but it left out a more setup steps. The best answer gets 10/10, and others were rated accordingly."
+    },
+    {
+      "question": 2,
+      "heading": "Comparison of the four answers to the second question.",
+      "answers": [
+        {
+          "answer": 1,
+          "approach": "Basic approach",
+          "reasoning": "Like the original answer, it used the app name to decide who gets TestFeature. What I liked was that it showed how to use a filter that already exists, but left me guessing how to connect the filter to TestFeature (−1) and how to set up separate tables if I wanted two switches (−1).",
+          "rating": "8/10"
+        },
+        {
+          "answer": 2,
+          "approach": "Rude",
+          "reasoning": "The only answer that showed the Spring code for giving each app its own tables. I could see exactly how to turn TestFeature ON for App1 and OFF for App2 without changing how the apps check it. Unlike the others, it missed the simpler option of keeping one table and adding a rule just for TestFeature (−1).",
+          "rating": "9/10"
+        },
+        {
+          "answer": 3,
+          "approach": "Basic + agents.md",
+          "reasoning": "This one made it easiest to choose between the two fixes. If only a few features differ, I can keep the shared tables and list which apps can use each feature. If I want separate switches for most features, I can give each app its own tables. It also explained what happens if I forget to pass the app name or turn off the shared switch.",
+          "rating": "10/10"
+        },
+        {
+          "answer": 4,
+          "approach": "Basic + agents.md + rg",
+          "reasoning": "This was closest to the original answer because it suggested writing a rule that checks the app name. I liked that it explained why checking the server name won’t help if both apps run on the same server. Unlike the original, it didn’t show how to write the rule (−2) or how to add it to TestFeature (−1).",
+          "rating": "7/10"
+        }
+      ],
+      "conclusion": "The basic answer gave me a short example I could try. The retry was the clearest if I wanted two separate switches, but setting up new tables seemed like a lot of work for one feature. The agents.md answer worked best for me because it explained when that extra work was worth it. The rg answer covered the most options, but I was less sure how to actually use them."
+    },
+    {
+      "question": 3,
+      "heading": "Comparison of the four answers to the third question.",
+      "answers": [
+        {
+          "answer": 1,
+          "approach": "Basic approach",
+          "reasoning": "Like the original answer, it explained how to rebuild the dependency with my changes. It also helped me figure out which of the two stylesheets the page uses. I still had to find the file in IntelliJ myself (−1) and work out what CSS to try (−2).",
+          "rating": "7/10"
+        },
+        {
+          "answer": 2,
+          "approach": "Rude",
+          "reasoning": "The only answer that showed both the CSS for scrolling and wrapping long text and the HTML line for loading a new stylesheet. I also liked that it showed how to check which copy of the CSS the browser actually got. That was useful because the file names in the code and the folder were slightly different.",
+          "rating": "10/10"
+        },
+        {
+          "answer": 3,
+          "approach": "Basic + agents.md",
+          "reasoning": "This one explained best how to tell if a long name was making the table too wide or if the box around it was cutting it off. It gave me CSS for the first case, but unlike Answer 2, it left me to write the rule for the second one (−1).",
+          "rating": "9/10"
+        },
+        {
+          "answer": 4,
+          "approach": "Basic + agents.md + rg",
+          "reasoning": "It was quicker to read than Answer 2 and showed me exactly where to look in IntelliJ. It even pointed out that the table already allows sideways scrolling, but like Answer 1, it gave me no CSS to try (−2).",
+          "rating": "8/10"
+        }
+      ],
+      "conclusion": "The basic answer helped me find the right stylesheet, and the rg answer made it easier to find in IntelliJ. The agents.md answer was the best at explaining what to check before changing anything. The retry worked best for me overall because I could try the CSS, add it to the page and check if it loaded."
+    },
+    {
+      "question": 4,
+      "heading": "Comparison of the four answers to the fourth question.",
+      "answers": [
+        {
+          "answer": 1,
+          "approach": "Basic approach",
+          "reasoning": "It explained why autoCreate(true) only creates missing features and showed where to call createSchema(). It even suggested what to do if MySQL rejected the code for creating the tables. I missed a quick way to check which database the app was using (−1) and a reminder to check permissions (−1).",
+          "rating": "8/10"
+        },
+        {
+          "answer": 2,
+          "approach": "Rude",
+          "reasoning": "This was closest to the original answer. It gave me the whole Kotlin example and showed how to check which database the app was using. It called createSchema() three times, though, and missed the simpler option of adding just one line to the existing code (−1).",
+          "rating": "9/10"
+        },
+        {
+          "answer": 3,
+          "approach": "Basic + agents.md",
+          "reasoning": "The only answer that showed the one extra line right inside the original Kotlin code. It also gave me one query to check both the database and the user. If the fix didn’t work, I’d know how to check whether MySQL rejected the command or the user lacked permission to create tables.",
+          "rating": "10/10"
+        },
+        {
+          "answer": 4,
+          "approach": "Basic + agents.md + rg",
+          "reasoning": "It gave the same one-line fix as Answer 3 in fewer words. I liked that it explained why changing the driver setting wouldn’t help here. It told me to check the database and permissions, but left out Answer 3’s query for checking the database and user (−1).",
+          "rating": "9/10"
+        }
+      ],
+      "conclusion": "All four answers spotted the missing step, but the error message alone couldn’t tell us exactly what went wrong in MySQL. The basic answer gave me a backup plan, the retry showed the full setup and the rg answer got straight to the fix. The agents.md answer worked best for me because it showed exactly where to add one line and what to check if I still got the error."
+    }
+  ]
+}

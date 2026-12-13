@@ -1,0 +1,8 @@
+<!-- Created by Codex (GPT-6). -->
+
+# Instructions for `dragon-rider-core/src/test/java/org/dragonrider/test/cache`
+
+This directory contains test Java sources in package `org.dragonrider.test.cache`.
+Follow the local JUnit conventions. Check the test setup for fixture dependencies and whether the class runs in the unit or integration phase.
+
+Local files include `CacheProxyTest.java`, `CacheProxyWithPollingTest.java`, `InMemoryCacheTest.java`.

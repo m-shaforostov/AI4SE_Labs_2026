@@ -61,3 +61,31 @@
 ## Task 3
 - Awarded: 2b
 - Commentary: I see reports and notes but not the skill itself, hope it actually exists; you observed some quality improvement and some drops in the output, including the need to revise the ADR twice - that might be ammended by refining the skill; overall, the skill should enable you to repeat a task with (significantly -but depends on task) less complicated prompts with less interactions (unless interaction are the point); for this task/length of conversation/environment the gains may be marginal or non-existent - it depends on several factors; the habit of storing completed (complex) tasks/sessions as skills and reusing them can help you create your own personal toolbox you can rely on
+
+# Week 06 Implementation
+- Awarded: 4.25b out of 5b
+- Commentary: Breakdown below
+
+## Task 1
+- Awarded: 0.5b
+- Commentary: CLI commands are the most reasonable option here, so nice; cool that this action has a background story (initial network access)
+
+## Task 2
+- Awarded: 0.25b
+- Commentary: AST-aware parsing would be more fitting for code files; also, the zero overlap leads to potential context-based information loss for border lines; pity that you do not support non-python files - they may also contain relevant information; but great that you exclude .git, build artifacts and such 
+
+## Task 3
+- Awarded: 1b
+- Commentary: TF-IDF is an okay choice, but an embedder model would have been better for this task; same for storage - a vector database over plain JSON
+
+## Task 4
+- Awarded: 0.5b
+- Commentary: cosine for vector similarity is the default, but usually also the best, so nice; cool that you went an extra mile with the verification
+
+## Task 5
+- Awarded: 1b
+- Commentary: great that your setup dealt with all the test cases, except for the contradicting one - you recognize the issue here nicely; cool that you found your way around even without API key
+
+## Bonus 1
+- Awarded: 1b
+- Commentary: you are correct that for code retrieval, when we know exact method, deterministic dependency search can yield more useful context than similarity; you nicely point out cases when similarity can work better - atop of that, it can also help with repository-level consistency and similar less-obvious aspects; dynamic context composition (over just rigid RAG) is nice; so is inclusion of the validation loop

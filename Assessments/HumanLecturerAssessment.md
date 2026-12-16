@@ -89,3 +89,37 @@
 ## Bonus 1
 - Awarded: 1b
 - Commentary: you are correct that for code retrieval, when we know exact method, deterministic dependency search can yield more useful context than similarity; you nicely point out cases when similarity can work better - atop of that, it can also help with repository-level consistency and similar less-obvious aspects; dynamic context composition (over just rigid RAG) is nice; so is inclusion of the validation loop
+
+# Week 08 Dissecting
+- Awarded: 6b out of 5b
+- Commentary: task 10 - cool that you utilize orchestration - do you also create specialized (sub)agents for later reuse? Also, maybe I misread, but do you have ways of managing MD files with ChatGPT or do you copy-paste?
+
+## Task 1 - System prompt
+- Awarded: 0.5b
+
+## Task 2 - Slash command
+- Awarded: 0.5b
+
+## Task 3 - AGENTS.md
+- Awarded: 0.5b
+
+## Task 4 - Profile / mode
+- Awarded: 0.5b
+
+## Task 5 - Skill
+- Awarded: 0.5b
+
+## Task 6 - Subagents
+- Awarded: 0.5b
+
+## Task 7 - MCP tools
+- Awarded: 0.5b
+
+## Task 8 - Rules
+- Awarded: 0.5b
+
+## Task 9 - Stored configuration
+- Awarded: 1b
+
+## Task 10 - Bonus: typical LLM workflow
+- Awarded: 1b
